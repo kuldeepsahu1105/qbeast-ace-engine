@@ -1,0 +1,16 @@
+apiVersion: ecosystem.awc.cloudera.com/v1alpha10
+kind: ChartCatalog
+metadata:
+  name: qbeast-ace-charts
+spec:
+  charts:
+    # Qbeast charts of USE release 0.10.2, pulled through the registry gate, like the
+    # images (imagecatalog.yaml).
+    - id: useEndpoint
+      registry: registry.qbeast.cloud
+      repository: qbeast-io/crossplane-saas/use-endpoint
+      version: "1.26.0"
+    - id: portal
+      registry: registry.qbeast.cloud
+      repository: qbeast-io/crossplane-saas/portal
+      version: "1.8.2"

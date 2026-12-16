@@ -1,0 +1,15 @@
+# Chart mirroring input for the Cloudera Anywhere Cloud tooling. It copies each
+# chart into the internal OCI registry and repoints the ChartCatalog at the copy,
+# the same way images.yaml works for container images.
+#
+# The ACE Technical Preview guide only describes charts.yaml next to an Operator
+# CR. Whether the tooling also picks it up for an Engine's chartCatalog is an
+# assumption. Keep names and versions in sync with chartcatalog.yaml.
+charts:
+  # Qbeast charts, published by crossplane-saas CI.
+  - repository: "oci://ghcr.io/qbeast-io/crossplane-saas"
+    name: use-endpoint
+    version: "1.26.0"
+  - repository: "oci://ghcr.io/qbeast-io/crossplane-saas"
+    name: portal
+    version: "1.8.2"

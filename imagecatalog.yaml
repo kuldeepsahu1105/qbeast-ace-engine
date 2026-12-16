@@ -1,0 +1,16 @@
+apiVersion: ecosystem.awc.cloudera.com/v1alpha10
+kind: ImageCatalog
+metadata:
+  name: qbeast-ace-default
+spec:
+  images:
+    # USE release 0.10.2, pulled through the Qbeast registry gate with the license key
+    # the Console's registry login holds.
+    - id: use
+      registry: registry.qbeast.cloud
+      repository: qbeast-io/use
+      tag: "aws-use-v0.10.12"
+    - id: portal
+      registry: registry.qbeast.cloud
+      repository: qbeast-io/qbeast-portal/environment-portal
+      tag: "v0.8.8"

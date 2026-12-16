@@ -1,0 +1,15 @@
+apiVersion: ecosystem.awc.cloudera.com/v1alpha10
+kind: EngineInstance
+metadata:
+  name: qbeast-ace-instance
+  namespace: default
+spec:
+  engine: qbeast-ace-engine
+  config:
+    # The Harmony Catalog holding the tables: its cluster-local URL and catalog name.
+    catalogUri: "http://harmony-catalog.harmony.svc.cluster.local:8181/api/catalog"
+    catalogWarehouse: "harmony_catalog"
+    warehouseBucket: "s3://example-lakehouse/warehouse"
+    storageRegion: "us-west-2"
+    storageAuthType: chain
+    irsaRoleArn: "arn:aws:iam::123456789012:role/qbeast-use"
